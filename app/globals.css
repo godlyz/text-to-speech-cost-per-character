@@ -1,45 +1,179 @@
-@import "tailwindcss";
-@import "./frame-theme.css";
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Red+Hat+Display:wght@600;700&display=swap");
 
-/* This site's stylesheet. It is the site's own file: its engineer writes the
-   look here (the :root colour, font, radius and motion values, the base
-   styles, anything else). The geometry is the platform's: app/frame.css
-   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
-   page's lines, the spacing and type scale and the control sizes, and the
-   line above adds its names beside Tailwind's own (p-group, gap-related,
-   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
-   radius utilities after the site's CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …); a variable the site does not
-   define paints nothing. Rename, extend or delete it as the design needs. */
-@theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-alt: var(--surface-alt);
-  --color-foreground: var(--text);
-  --color-muted: var(--text-muted);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
-  --color-on-accent: var(--on-accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-accent-line: var(--accent-line);
-  --color-secondary: var(--secondary);
-  --color-secondary-ink: var(--secondary-ink);
-  --color-secondary-soft: var(--secondary-soft);
-  --color-secondary-line: var(--secondary-line);
-  --color-ok: var(--ok);
-  --color-warn: var(--warn);
-  --color-bad: var(--bad);
-  --color-ok-ink: var(--ok-ink);
-  --color-warn-ink: var(--warn-ink);
-  --color-bad-ink: var(--bad-ink);
-  --color-ok-soft: var(--ok-soft);
-  --color-warn-soft: var(--warn-soft);
-  --color-bad-soft: var(--bad-soft);
-  --color-ok-line: var(--ok-line);
-  --color-warn-line: var(--warn-line);
-  --color-bad-line: var(--bad-line);
+:root {
+  --background: #16333a;
+  --surface: #1f434c;
+  --surface-alt: #1a3a42;
+  --text: #eef4f2;
+  --text-muted: #b7c9c9;
+  --accent: #f0b35a;
+  --accent-ink: #1a2a2e;
+  --secondary: #8fb3b8;
+  --line: #2f5a64;
+  --radius: 14px;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --font-display: "Red Hat Display", "IBM Plex Sans", system-ui, sans-serif;
+}
+html { background: var(--background); color-scheme: dark; }
+body { background: var(--background); color: var(--text); font-family: var(--font-text); font-size: 17px; line-height: 1.55; }
+h1, h2, h3, .ss-brand-name { font-family: var(--font-display); letter-spacing: -0.01em; text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
+a { color: var(--accent); }
+a:hover { text-decoration-thickness: 2px; }
+.ss-skip { position: absolute; left: 8px; top: -60px; background: var(--accent); color: var(--accent-ink); padding: 10px 16px; border-radius: 8px; z-index: 100; }
+.ss-skip:focus { top: 8px; }
 
-  --radius-panel: var(--radius);
-  --radius-control: var(--radius-control);
+/* header + footer */
+.ss-header { background: var(--background); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
+.ss-header-row { display: flex; align-items: center; gap: 24px; min-height: 64px; padding: 8px 24px; max-width: 1200px; margin: 0 auto; }
+.ss-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; }
+.ss-brand-name { font-weight: 700; font-size: 17px; line-height: 1.2; min-width: 0; }
+.ss-brand-mark img { width: 32px; height: 32px; display: block; }
+.ss-header-nav { display: flex; align-items: center; gap: 20px; margin-left: auto; }
+.ss-header-nav a { color: var(--text); text-decoration: none; font-weight: 500; padding: 10px 2px; }
+.ss-header-nav a:hover { color: var(--accent); }
+.ss-header-nav a[aria-current="page"] { color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
+.ss-header-group summary { cursor: pointer; color: var(--text); padding: 10px 2px; list-style: none; }
+.ss-header-drop { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.ss-header-drop a { display: block; padding: 10px 12px; border-radius: 6px; white-space: nowrap; }
+.ss-header-menu summary { list-style: none; cursor: pointer; padding: 10px; border-radius: 8px; color: var(--text); }
+.ss-header-menu summary::-webkit-details-marker { display: none; }
+.ss-header-menu[open] summary, .ss-header-menu summary:hover { background: var(--surface); }
+.ss-header-drawer { position: absolute; right: 16px; top: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: grid; gap: 4px; min-width: 200px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.ss-header-drawer a { display: block; padding: 12px; border-radius: 8px; }
+.ss-footer { background: var(--surface-alt); border-top: 1px solid var(--line); padding: 48px 0 32px; margin-top: 64px; }
+.ss-footer-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; }
+.ss-footer-title { font-size: 14px; color: var(--secondary); margin: 0 0 12px; font-weight: 600; }
+.ss-footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ss-footer-links a { color: var(--text); text-decoration: none; }
+.ss-footer-links a:hover { color: var(--accent); }
+.ss-footer-small { margin-top: 32px; color: var(--text-muted); font-size: 14px; display: flex; gap: 16px; flex-wrap: wrap; }
+
+/* controls */
+.ss-tool textarea, .ss-tool input, .ss-tool select, .ss-contact textarea, .ss-contact input, .ss-contact select {
+  width: 100%; font: inherit; color: var(--text); background: var(--background); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; min-height: 48px;
+}
+.ss-tool textarea:focus, .ss-tool input:focus, .ss-tool select:focus, .ss-contact textarea:focus, .ss-contact input:focus, .ss-contact select:focus { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 1px; }
+.ss-tool select, .ss-contact select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%), linear-gradient(135deg, var(--accent) 50%, transparent 50%); background-position: calc(100% - 20px) 55%, calc(100% - 14px) 55%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 40px; }
+button.ss-primary, .ss-closing-link { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 28px; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: 600; border: 1px solid var(--accent); cursor: pointer; text-decoration: none; }
+button.ss-primary:hover { filter: brightness(1.08); }
+button.ss-primary:active { filter: brightness(0.9); transform: translateY(1px); }
+button.ss-primary[aria-disabled="true"], button.ss-primary:disabled { opacity: .55; cursor: not-allowed; }
+.ss-secondary { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 10px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; cursor: pointer; }
+.ss-secondary:hover { border-color: var(--accent); color: var(--accent); }
+.ss-hint { color: var(--text-muted); font-size: 14px; margin: 6px 0 0; }
+.cost-settings { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: end; }
+.cost-more summary { cursor: pointer; padding: 12px 0; color: var(--secondary); font-weight: 500; }
+.cost-more[open] summary { color: var(--accent); }
+.cost-wait { min-height: 1.4em; }
+.cost-result { display: grid; gap: 12px; }
+.cost-title { margin: 0; font-size: 20px; }
+.cost-summary { margin: 0; color: var(--text-muted); }
+.cost-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.cost-table th, .cost-table td { padding: 10px 8px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.cost-table .num { text-align: right; white-space: nowrap; }
+.cost-table thead th { color: var(--secondary); font-weight: 500; font-size: 13px; }
+.cost-table a { color: var(--text); text-decoration-color: var(--accent); }
+.cost-amount { position: relative; }
+.cost-bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--accent); opacity: .55; margin-right: 8px; vertical-align: middle; transition: width 300ms ease-out; }
+.cost-row { animation: row-in 160ms ease-out both; }
+@keyframes row-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.cost-checked { color: var(--text-muted); font-size: 13px; margin: 0; }
+[data-shipsite-results] { margin-top: 16px; }
+[data-shipsite-results] button { font-family: var(--font-text); }
+
+/* page sections */
+.ss-section { padding-block: 56px; }
+.ss-band { background: var(--surface-alt); }
+.ss-price-table { width: 100%; border-collapse: collapse; }
+.ss-scroll { max-width: 100%; overflow-x: auto; }
+.ss-scroll table { min-width: 520px; }
+.ss-price-table caption { text-align: left; color: var(--secondary); font-size: 14px; padding-bottom: 8px; }
+.ss-price-table th, .ss-price-table td { padding: 10px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+.ss-price-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.ss-price-table thead th { color: var(--secondary); font-weight: 500; }
+.ss-price-table tfoot td { color: var(--text-muted); font-size: 13px; border-bottom: 0; }
+.free-tier { display: grid; gap: 16px; margin: 0; }
+.free-tier dt { font-weight: 600; color: var(--accent); }
+.free-tier dd { margin: 2px 0 0; }
+.home-aside h3 { margin: 0 0 12px; font-size: 18px; }
+.home-figure-note { color: var(--text-muted); border-left: 3px solid var(--accent); padding-left: 14px; }
+.ss-points li { padding-left: 0; }
+.ss-points .ss-point-title { color: var(--text); }
+.ss-faq-item { border-bottom: 1px solid var(--line); }
+.ss-faq-item summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+.ss-faq-item[open] summary { color: var(--accent); }
+.ss-faq-answer { color: var(--text-muted); padding-bottom: 14px; }
+.ss-closing .ss-closing-link { font-size: 18px; }
+.legal-page .legal-meta { color: var(--text-muted); font-size: 14px; }
+.legal-page .ss-section { padding-block: 40px; }
+.legal-page ul { padding-left: 20px; }
+.contact-grid { width: 100%; max-width: 1040px; display: grid; gap: 20px; }
+.ss-backtool { font-weight: 600; font-size: 18px; }
+
+@media (max-width: 700px) {
+  .ss-header-row { gap: 12px; padding: 8px 14px; }
+  .ss-header-nav { display: none; }
+  .ss-brand-name { font-size: 15px; }
+  .cost-settings { grid-template-columns: 1fr; }
+  .cost-form textarea { width: 100%; min-width: 0; }
+  .cost-table th, .cost-table td { padding: 8px 6px; font-size: 14px; }
+  .ss-section { padding-block: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cost-row, .cost-bar { animation: none; transition: none; }
+}
+.cost-hint { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+.cost-hint .ss-hint { margin: 0; }
+.cost-count { font-size: 14px; font-weight: 600; color: var(--secondary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* the result lands under the input at the tool's full width, not in a half column */
+.ss-tool-body[data-split]:has(.cost-result) { grid-template-columns: minmax(0, 1fr); }
+/* the price table shares the content edge of the reading sections; it scrolls in its own box */
+.home-narrow > .ss-container { grid-column: content; }
+.home-narrow .ss-scroll table { min-width: 520px; }
+
+/* tables read as tables: cells size to their content, long ones scroll in their box */
+table.cost-table, table.ss-price-table { width: 100%; border-collapse: collapse; }
+table.cost-table th, table.cost-table td, table.ss-price-table th, table.ss-price-table td { width: auto; }
+.ss-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+.ss-scroll table { min-width: 520px; }
+.cost-result th, .cost-result td, .ss-scroll th, .ss-scroll td { padding: 12px 14px; }
+.cost-amount { white-space: nowrap; }
+
+/* contact page: the form is the tool, the lead sits beside it */
+.contact-form { display: grid; gap: 18px; width: 100%; max-width: 640px; margin: 0 auto; text-align: left; }
+.contact-form label { display: grid; gap: 6px; }
+.contact-form label > span { font-weight: 500; color: var(--text); }
+.contact-form .ss-primary { width: 100%; }
+.contact-form [data-shipsite-status]:not(:empty) { font-weight: 600; color: var(--accent); }
+
+@media (min-width: 1000px) {
+  .contact-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 48px; align-items: start; text-align: left; }
+  .contact-grid > aside { min-width: 0; max-width: 360px; justify-self: stretch; width: 100%; }
+  .contact-grid .contact-form { margin: 0; max-width: none; }
+  .contact-aside p { margin: 0 0 14px; }
+}
+
+/* a grid child never widens its column: tables scroll inside their own box */
+.ss-tool-body > .ss-tool-part, .cost-result { min-width: 0; max-width: 100%; }
+.cost-result .cost-title, .cost-result .cost-summary { overflow-wrap: anywhere; }
+
+/* the result table: one set of rules for every width; a long table scrolls in its own box */
+.cost-result th, .cost-result td { padding: 10px 10px; }
+.cost-result th:last-child, .cost-result td:last-child { padding-right: 4px; }
+.cost-result td.num { text-align: right; }
+.cost-result a, .cost-result th, .cost-result td { overflow-wrap: anywhere; }
+
+/* the cost bar is the cell's own ground, so it never widens the table */
+.cost-amount { position: relative; white-space: nowrap; }
+.cost-amount::before { content: ""; position: absolute; inset: 4px auto 4px 4px; width: var(--w, 0%); min-width: 0; max-width: calc(100% - 8px); border-radius: 4px; background: var(--accent); opacity: .28; transition: width 300ms ease-out; }
+.cost-amount > strong { position: relative; }
+.cost-bar { display: none; }
+
+@media (min-width: 1000px) {
+  .cost-form textarea, .ss-tool-part textarea { width: 100%; min-height: 190px; }
+  .cost-result { overflow-x: visible; }
+}
+@media (max-width: 700px) {
+  .cost-result th, .cost-result td { padding: 8px 6px; font-size: 14px; }
 }
