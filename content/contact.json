@@ -1,0 +1,74 @@
+{
+  "title": "Text to Speech Cost Per Character: Contact",
+  "description": "Report a wrong or missing text to speech price, or a calculator result that does not add up, through the contact form. Include the provider, the figure you saw and where.",
+  "h1": "Contact",
+  "heroText": "Spotted a price that no longer matches a provider's page, or a service the calculator leaves out? Tell the person who runs this site through the form below.",
+  "ctas": [
+    {
+      "label": "Back to the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write, and what to include",
+      "body": "Say which of these yours is and add the details listed, so it can be checked without a follow-up message.",
+      "items": [
+        {
+          "title": "A price that looks wrong",
+          "body": "Name the service and the voice or model, the figure the calculator shows and the figure you expected. If you saw it on the provider's own site, give that page's address."
+        },
+        {
+          "title": "A service that is missing",
+          "body": "Name the provider and link to its pricing page. It needs to charge per character, because models billed per token cannot be converted."
+        },
+        {
+          "title": "A result that does not add up",
+          "body": "Give the character count the calculator showed, the row you doubted and the number you worked out by hand."
+        },
+        {
+          "title": "A page that did not work",
+          "body": "Say what you clicked, what happened instead, and which browser and device you were using."
+        }
+      ]
+    },
+    {
+      "id": "what-happens-next",
+      "title": "What happens next",
+      "body": "Messages reach the person who runs this site. A price that no longer matches a provider's page is corrected in the [calculator's table](/) once it has been checked against that page."
+    },
+    {
+      "id": "cannot-help",
+      "title": "What the site cannot help with",
+      "body": "Some requests belong elsewhere.",
+      "items": [
+        {
+          "title": "A bill from a provider",
+          "body": "Charges, refunds and account access are handled by the service that billed you. This site does not sell speech and holds no account with any provider."
+        },
+        {
+          "title": "Choosing a voice",
+          "body": "The site compares prices, not sound. Use each provider's free allowance to listen before you decide."
+        },
+        {
+          "title": "Your data",
+          "body": "To ask what is held about you or to have a message deleted, write here too. The [privacy page](/privacy/) explains what that is."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact",
+    "url": "https://site.example/contact/",
+    "description": "Report a wrong or missing text to speech price through the contact form.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Text to Speech Cost Per Character",
+      "url": "https://site.example/"
+    }
+  }
+}

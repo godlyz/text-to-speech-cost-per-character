@@ -1,0 +1,68 @@
+{
+  "title": "Text to Speech Cost Per Character: Terms of Use",
+  "description": "The terms for using Text to Speech Cost Per Character: what the estimates are, how to check a provider's official pricing page, and who is responsible for what.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover your use of Text to Speech Cost Per Character, an independent site run by its owner. The site is a calculator: you enter a character count and it works out what a provider would charge. By using it you agree to the points below.",
+  "ctas": [
+    {
+      "label": "Work out a cost",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-numbers-are",
+      "title": "What the numbers are",
+      "body": "Every figure on this site is an estimate to help you plan a budget, not a bill. Prices change, so check the provider before you commit money.",
+      "items": [
+        {
+          "title": "List prices",
+          "body": "The per-million-character rates come from each provider's official pricing page on the date marked as last verified next to the rate. A provider can change a rate after that date."
+        },
+        {
+          "title": "Billing units differ",
+          "body": "One provider bills per character, another per audio tokens or per minute of speech, and credits packages may count characters their own way. The calculator converts them to a cost per character so you can compare like with like."
+        },
+        {
+          "title": "Estimates of length",
+          "body": "Figures such as characters per minute are rough guides to how long a script will sound. Real duration depends on the voice and the reading pace."
+        },
+        {
+          "title": "Pay-as-you-go only",
+          "body": "Results assume pay-as-you-go list prices. Free allowances, minimum monthly spends, subscriptions and volume discounts are not included unless the page says so."
+        }
+      ]
+    },
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The calculator is free to use for working out your own budgets. Keep three things in mind while you use it.",
+      "items": [
+        {
+          "title": "Check before you buy",
+          "body": "Before you sign up with a provider, confirm the rate, the billing unit and any free tier on that provider's official pricing page. The charge on your provider invoice is the one that counts."
+        },
+        {
+          "title": "No professional advice",
+          "body": "The figures are general information, not financial or purchasing advice for your specific project."
+        },
+        {
+          "title": "Other companies' names",
+          "body": "Provider and product names belong to their owners. Naming them is only to identify whose prices are shown: this site is independent and not affiliated with, sponsored by or endorsed by any of them."
+        }
+      ]
+    },
+    {
+      "id": "responsibility-and-contact",
+      "title": "Responsibility and contact",
+      "body": "The site is provided as it is, without a warranty, and the owner is not liable for losses that follow from a decision made on an estimate. If a result from the calculator looks wrong, send the input and the figure you expected through the form on the [contact page](/contact/). How the site handles what you type is described in the [privacy policy](/privacy/), and browser storage is covered in the [cookie policy](/cookies/). These terms were last reviewed on 29 December 2026 and may be updated, with the date on this page changed to match."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "url": "https://site.example/terms/"
+  }
+}

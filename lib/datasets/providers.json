@@ -1,0 +1,411 @@
+{
+ "collection": "providers",
+ "observedAt": "2026-12-29T19:12:05.118Z",
+ "recordCount": 45,
+ "records": [
+  {
+   "name": "Amazon Polly (Standard)",
+   "fields": {
+    "primary-pricing-metric": "Per-Character",
+    "estimated-cost-per-1m-chars": "$4.00",
+    "estimated-cost-per-audio-hour": "~$0.18"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "Google Cloud TTS (Neural)",
+   "fields": {
+    "primary-pricing-metric": "Per-Character",
+    "estimated-cost-per-1m-chars": "$16.00",
+    "estimated-cost-per-audio-hour": "~$0.72"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "ElevenLabs (Multilingual v2)",
+   "fields": {
+    "primary-pricing-metric": "Character Credits / Sub",
+    "estimated-cost-per-1m-chars": "$40.00 - $90.00",
+    "estimated-cost-per-audio-hour": "$1.80 - $4.05"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "OpenAI Audio API (TTS-1)",
+   "fields": {
+    "primary-pricing-metric": "Per-Character",
+    "estimated-cost-per-1m-chars": "$15.00 ($0.015/1k)",
+    "estimated-cost-per-audio-hour": "~$0.68"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "OpenAI Realtime API (Voice)",
+   "fields": {
+    "primary-pricing-metric": "Per-Token (Audio + Text)",
+    "estimated-cost-per-1m-chars": "N/A (Token based)",
+    "estimated-cost-per-audio-hour": "$14.00 - $24.00"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "Best For",
+   "fields": {
+    "per-minute-model": "Podcasts, Audiobooks, IVR, Conversational Bots",
+    "per-character-model": "Dynamic web apps, notification alerts, localized TTS",
+    "concurrency-dedicated-model": "High-volume call centers, enterprise platforms, broadcast systems"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "Cost Predictability",
+   "fields": {
+    "per-minute-model": "High (Direct mapping to finished audio length)",
+    "per-character-model": "Moderate (Fluctuates with text density and retries)",
+    "concurrency-dedicated-model": "Very High (Fixed infrastructure reservation fee)"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "Latency Guarantees",
+   "fields": {
+    "per-minute-model": "Varies by provider tier",
+    "per-character-model": "Standard queue processing",
+    "concurrency-dedicated-model": "Guaranteed low-latency via reserved compute hardware"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "Scalability Risk",
+   "fields": {
+    "per-minute-model": "Costs scale linearly with usage duration",
+    "per-character-model": "Unbounded text inputs can trigger unexpected cost spikes",
+    "concurrency-dedicated-model": "Paying for idle capacity during low-traffic hours"
+   },
+   "sourceUrl": "https://voxcloneai.com/blog/voice-ai-pricing-explained-per-minute-vs-per-character-vs-concurrency-2026-guide"
+  },
+  {
+   "name": "Sentences to record",
+   "fields": {
+    "full-re-recording": "9",
+    "changed-sentences-only": "3"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Words to record",
+   "fields": {
+    "full-re-recording": "72",
+    "changed-sentences-only": "24"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Characters to generate",
+   "fields": {
+    "full-re-recording": "398",
+    "changed-sentences-only": "129"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Audio to listen to and approve",
+   "fields": {
+    "full-re-recording": "33 seconds",
+    "changed-sentences-only": "11 seconds"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Captions to check",
+   "fields": {
+    "full-re-recording": "The whole file",
+    "changed-sentences-only": "The changed lines and the timing after them"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Team",
+   "fields": {
+    "billed-monthly": "$49 a month",
+    "billed-yearly": "$294 a year, $24.50 a month",
+    "seats": "3",
+    "new-recordings-a-month": "5 hours"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Business",
+   "fields": {
+    "billed-monthly": "$199 a month",
+    "billed-yearly": "$1,194 a year, $99.50 a month",
+    "seats": "10",
+    "new-recordings-a-month": "25 hours"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Scale",
+   "fields": {
+    "billed-monthly": "$499 a month",
+    "billed-yearly": "$2,994 a year, $249.50 a month",
+    "seats": "30",
+    "new-recordings-a-month": "100 hours"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "1 language, full script once",
+   "fields": {
+    "characters": "1,800",
+    "elevenlabs-api": "0.14 USD",
+    "google-cloud-chirp-3-hd": "0.05 USD"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "4 languages, full script once",
+   "fields": {
+    "characters": "7,200",
+    "elevenlabs-api": "0.58 USD",
+    "google-cloud-chirp-3-hd": "0.22 USD"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "4 languages, full script 3 times",
+   "fields": {
+    "characters": "21,600",
+    "elevenlabs-api": "1.73 USD",
+    "google-cloud-chirp-3-hd": "0.65 USD"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "4 languages, full script once, then one changed sentence of 90 characters",
+   "fields": {
+    "characters": "7,560",
+    "elevenlabs-api": "0.60 USD",
+    "google-cloud-chirp-3-hd": "0.23 USD"
+   },
+   "sourceUrl": "https://syntheticspeech.ai/"
+  },
+  {
+   "name": "Price",
+   "fields": {
+    "what-we-show": "$8 / $40 per 1M tokens, input and output",
+    "where-it-comes-from": "developers.openai.com Every model page links to its source, and says so when a price comes from a reseller.",
+    "checked": "29 Dec 2026"
+   },
+   "sourceUrl": "https://www.aiblogly.com/"
+  },
+  {
+   "name": "Ranking",
+   "fields": {
+    "what-we-show": "1551 Elo text board , max effort",
+    "where-it-comes-from": "LMArena People pick the better of two answers without seeing the model names. Their votes set the score.",
+    "checked": "29 Dec 2026"
+   },
+   "sourceUrl": "https://www.aiblogly.com/"
+  },
+  {
+   "name": "Test score",
+   "fields": {
+    "what-we-show": "94% FrontierMath : research-level mathematics , max effort",
+    "where-it-comes-from": "Epoch AI Scores from SimpleBench, LiveBench and Aider come from their own boards."
+   },
+   "sourceUrl": "https://www.aiblogly.com/"
+  },
+  {
+   "name": "Our own test",
+   "fields": {
+    "what-we-show": "60 of 60 invoices read correctly by gpt-oss-20b on Groq , for $ 0.0062 at list price",
+    "where-it-comes-from": "AIblogly test log We run some APIs ourselves and publish the errors and the bill. See how we test .",
+    "checked": "2 Dec 2026"
+   },
+   "sourceUrl": "https://www.aiblogly.com/"
+  },
+  {
+   "name": "Anthropic (Claude)",
+   "fields": {
+    "page-we-read": "platform.claude.com/docs/en/about-claude/pricing",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "OpenAI (GPT)",
+   "fields": {
+    "page-we-read": "developers.openai.com/api/docs/pricing",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "Google (Gemini)",
+   "fields": {
+    "page-we-read": "aistudio.google.com/docs/pricing",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "xAI (Grok)",
+   "fields": {
+    "page-we-read": "docs.x.ai/docs/models",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "DeepSeek",
+   "fields": {
+    "page-we-read": "api-docs.deepseek.com/quick_start/pricing",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "Mistral",
+   "fields": {
+    "page-we-read": "docs.mistral.ai/inference/pricing",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "Perplexity",
+   "fields": {
+    "page-we-read": "docs.perplexity.ai/docs/agent-api/models",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "Z.ai (GLM)",
+   "fields": {
+    "page-we-read": "docs.z.ai/guides/overview/pricing",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "Moonshot AI (Kimi)",
+   "fields": {
+    "page-we-read": "platform.kimi.ai/docs/pricing/chat",
+    "last-checked": "November 13, 2026"
+   },
+   "sourceUrl": "https://createchz.com/"
+  },
+  {
+   "name": "OpenAI TTS",
+   "fields": {
+    "free-tier": "None",
+    "starting-price": "$15/1M chars",
+    "pricing-model": "Pay per character",
+    "best-for": "Simple integration, consistent quality"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "ElevenLabs",
+   "fields": {
+    "free-tier": "10K chars/mo",
+    "starting-price": "$6/month",
+    "pricing-model": "Subscription",
+    "best-for": "Premium quality, voice cloning"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Amazon Polly",
+   "fields": {
+    "free-tier": "5M chars/12mo",
+    "starting-price": "$4.00/1M chars",
+    "pricing-model": "Pay per character",
+    "best-for": "AWS integration, enterprise scale"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Murf AI",
+   "fields": {
+    "free-tier": "10 min/mo",
+    "starting-price": "$19/month",
+    "pricing-model": "Subscription",
+    "best-for": "Video editing, emotional voices"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Speechify",
+   "fields": {
+    "free-tier": "Limited",
+    "starting-price": "$139/year",
+    "pricing-model": "Annual subscription",
+    "best-for": "1000+ voices, celebrity voices"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Chatterbox Turbo",
+   "fields": {
+    "free-tier": "Free (MIT)",
+    "starting-price": "$0 self-hosted",
+    "pricing-model": "Open source / cloud API",
+    "best-for": "Voice cloning, emotion control"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Microsoft MAI-Voice-1 NEW",
+   "fields": {
+    "free-tier": "None",
+    "starting-price": "$22/1M chars",
+    "pricing-model": "Pay per character",
+    "best-for": "60s audio in 1s, ultra-low latency"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Dia2 (Nari Labs)",
+   "fields": {
+    "free-tier": "Free (open-source)",
+    "starting-price": "$0.04/1K chars",
+    "pricing-model": "Open source / cloud API",
+    "best-for": "Streaming TTS, 2-speaker dialogue"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Gemini 3.8 Flash #6 ARENA",
+   "fields": {
+    "free-tier": "Free (quota)",
+    "starting-price": "~$0.012/1K chars",
+    "pricing-model": "Pay per token",
+    "best-for": "200+ audio tags, 70+ languages"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Grok TTS (xAI) BETA",
+   "fields": {
+    "free-tier": "None",
+    "starting-price": "$4.20/1M chars",
+    "pricing-model": "Pay per character",
+    "best-for": "Speech tags, WebSocket streaming"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  },
+  {
+   "name": "Inworld TTS",
+   "fields": {
+    "free-tier": "~70 min trial",
+    "starting-price": "$15-20/1M chars",
+    "pricing-model": "Pay per character",
+    "best-for": "Closed-loop TTS-2, voice cloning, <250ms"
+   },
+   "sourceUrl": "https://texttolab.com/pricing"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T19:11:50.514Z",
+  "assets": {
+    "/images/narrator-with-script.jpg": {
+      "path": "/images/narrator-with-script.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Over-the-shoulder view of a person wearing headphones reading an open book at a dark desk with a silver condenser microphone and a wooden keyboard nearby.",
+      "subjectTags": [
+        "narrator",
+        "microphone",
+        "headphones",
+        "open book",
+        "desk",
+        "podcasting"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T19:11:50.514Z",
+      "sourceEtag": "963bb07e317ab8534d06ce39a50dc9e2"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-29T19:11:50.514Z"
+  }
+}

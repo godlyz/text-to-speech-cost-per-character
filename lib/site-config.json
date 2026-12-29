@@ -1,0 +1,1106 @@
+{
+  "title": "Text to Speech Cost Per Character",
+  "description": "Paste your script and see what it costs to synthesize on each text to speech service, with every price linked to its official page.",
+  "brandName": "Text to Speech Cost Per Character",
+  "domain": "text-to-speech-cost-per-character.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Text to Speech Cost Per Character: Free TTS Price Calculator",
+    "description": "Paste your script to see its synthesis cost on Amazon Polly, Google Cloud, Deepgram and ElevenLabs, each price linked to its official page. Free, no sign-up.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Calculator",
+    "role": "tool",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "90c586a2cfb6079dbfb8464766bba390251238f8c2324dd42e1c116ff4a7ba15",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:48283604c807391316e89b8fdcbe59b265088a740ee673c9dc08e6ef645ee64e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Text to Speech Cost Per Character: Contact",
+    "description": "Report a wrong or missing text to speech price, or a calculator result that does not add up, through the contact form. Include the provider, the figure you saw and where.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Text to Speech Cost Per Character: Contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1364dd981e3bf95adc77762718961e8a37de771cca80471836f266d017ee38fe",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:385706d310686b99ddd3b2bcbedbee4fa4044a94e5687323ac450dbceb0111da",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Text to Speech Cost Per Character: Privacy Policy",
+    "description": "What happens to the text you paste into the calculator, the messages you send and the cookies this site uses. No accounts, no advertising cookies, no sign-up.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Text to Speech Cost Per Character: Privacy Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f4d3afe3621691ef35fac403f8f81bb55646896da19a326b74a69a8de2362e7f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Text to Speech Cost Per Character: Terms of Use",
+    "description": "The terms for using Text to Speech Cost Per Character: what the estimates are, how to check a provider's official pricing page, and who is responsible for what.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Text to Speech Cost Per Character: Terms of Use",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:9d9c3cb76f293946cced0039c07a0edb716d6a6e75b2a16afe6be65a75709d44",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Text to Speech Cost Per Character: Cookie Policy",
+    "description": "What Text to Speech Cost Per Character stores in your browser, why a cost calculator needs almost nothing, and how you clear it.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Text to Speech Cost Per Character: Cookie Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:812f5665c82ec755f00f3eca41680c532ca32cd7755afda83e2f9fba2180b6e6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Calculator",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#16333a",
+  "surface": "#1f434c",
+  "text": "#eef4f2",
+  "accent": "#f0b35a",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.5,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 85,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#16333a",
+    "surface": "#1f434c",
+    "text": "#eef4f2",
+    "accent": "#f0b35a",
+    "secondary": "#8fb3b8",
+    "gradient": {
+      "angle": 180,
+      "from": "#30423e",
+      "to": "#575944"
+    },
+    "font": "'IBM Plex Sans', system-ui, sans-serif",
+    "headingFont": "'Red Hat Display', system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "cards": "",
+    "faq": "",
+    "table": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "One script, fourteen prices, every one checkable.",
+    "lede": "Paste a script and see its character count and what it costs on each text to speech service, with every price linked to its official page."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "一行紧凑标题，工具上方不放别的",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "一张深色面板分两栏：左栏一个占满栏宽的大文本框（工具自己的输入，在浏览器里数出字符数并填给 character_coun",
+        "capability": "script-cost",
+        "motion": "字符计数随输入即时走字；结果行自上而下依次淡入，120 毫秒内"
+      },
+      {
+        "type": "prose",
+        "variant": "工具下的一句话短答",
+        "source": "how-to-use",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "steps",
+        "variant": "四步，数字与正文同字号，桌面上横排",
+        "source": "how-to-use"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "table",
+                "variant": "深色表，表头在面板色上，数字等宽右对齐，服务名是官方链接",
+                "source": "list-prices",
+                "mobilePresentation": "cards"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 4,
+            "sticky": true,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "每家一段，标题为服务名，无图标",
+                "source": "free-tier"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "安静条目：短标题加一段，无边框",
+                "source": "how-to-read"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "同上，标题后加一句限定",
+                "source": "limits"
+              },
+              {
+                "type": "media",
+                "variant": "列宽的图书馆照片，下面一行小字说明，不加框",
+                "source": "how-to-read"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "一个琥珀实心链接，词是工具自己的动词，指向本页 #tool",
+        "source": "closing"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "标题 Contact 加一句导语",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "form",
+                  "variant": "深色面板：一个下拉、一个大文本框、一个琥珀主按钮，按钮下是状态行",
+                  "capability": "contact-message",
+                  "children": [
+                    {
+                      "type": "select",
+                      "label": "What is this about",
+                      "name": "subject",
+                      "required": true,
+                      "options": [
+                        "[object Object]",
+                        "[object Object]",
+                        "[object Object]",
+                        "[object Object]",
+                        "[object Object]"
+                      ]
+                    },
+                    {
+                      "type": "textarea",
+                      "label": "Your message",
+                      "name": "message",
+                      "placeholder": "Name the service, the figure you saw and where",
+                      "required": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "安静条目",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "一句话，带回到比价表的链接",
+          "source": "what-happens-next"
+        },
+        {
+          "type": "cards",
+          "variant": "三条，无图标",
+          "source": "cannot-help"
+        },
+        {
+          "type": "actions",
+          "variant": "一个琥珀链接 'Back to the calculator'",
+          "source": "what-happens-next"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑标题，工具上方不放别的",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "一张深色面板分两栏：左栏一个占满栏宽的大文本框（工具自己的输入，在浏览器里数出字符数并填给 character_coun",
+          "capability": "script-cost",
+          "motion": "字符计数随输入即时走字；结果行自上而下依次淡入，120 毫秒内"
+        },
+        {
+          "type": "prose",
+          "variant": "工具下的一句话短答",
+          "source": "how-to-use",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "steps",
+          "variant": "四步，数字与正文同字号，桌面上横排",
+          "source": "how-to-use"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "深色表，表头在面板色上，数字等宽右对齐，服务名是官方链接",
+                  "source": "list-prices",
+                  "mobilePresentation": "cards"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "每家一段，标题为服务名，无图标",
+                  "source": "free-tier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "安静条目：短标题加一段，无边框",
+                  "source": "how-to-read"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "同上，标题后加一句限定",
+                  "source": "limits"
+                },
+                {
+                  "type": "media",
+                  "variant": "列宽的图书馆照片，下面一行小字说明，不加框",
+                  "source": "how-to-read"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "一个琥珀实心链接，词是工具自己的动词，指向本页 #tool",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "script-cost",
+    "title": "Script cost per character",
+    "summary": "Counts the characters in a pasted text and prices it on every per-character text to speech service at list price, optionally after the free allowance.",
+    "operation": "formula",
+    "params": {
+      "expression": "max(0, (character_count * repeats_per_month - free_tier_chars) * rate / 1000000)",
+      "precision": 2,
+      "unit": "USD"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The text is counted and priced in your browser and never sent to this site.",
+    "inputs": [
+      {
+        "id": "character_count",
+        "kind": "number",
+        "label": "Characters in your script",
+        "placeholder": "Paste your script to count it",
+        "required": true
+      },
+      {
+        "id": "repeats_per_month",
+        "kind": "number",
+        "label": "Scripts per month",
+        "required": true
+      },
+      {
+        "id": "free_tier_chars",
+        "kind": "select",
+        "label": "Free allowance (More options)",
+        "required": true,
+        "options": [
+          {
+            "value": "0",
+            "label": "None"
+          },
+          {
+            "value": "10000",
+            "label": "ElevenLabs free plan: 10,000 a month"
+          },
+          {
+            "value": "100000",
+            "label": "Amazon Polly Generative: 100,000 a month, first 12 months"
+          },
+          {
+            "value": "500000",
+            "label": "Amazon Polly Long-Form: 500,000 a month, first 12 months"
+          },
+          {
+            "value": "1000000",
+            "label": "Amazon Polly neural / Google Cloud Neural2: 1,000,000 a mont"
+          },
+          {
+            "value": "4000000",
+            "label": "Google Cloud standard and WaveNet: 4,000,000 a month"
+          },
+          {
+            "value": "5000000",
+            "label": "Amazon Polly Standard: 5,000,000 a month, no end date"
+          }
+        ]
+      },
+      {
+        "id": "rate",
+        "kind": "select",
+        "label": "Service and voice",
+        "required": true,
+        "options": [
+          {
+            "value": "4",
+            "label": "Amazon Polly Standard: $4.00 per 1M"
+          },
+          {
+            "value": "16",
+            "label": "Amazon Polly Neural: $16.00 per 1M"
+          },
+          {
+            "value": "30",
+            "label": "Amazon Polly Generative: $30.00 per 1M"
+          },
+          {
+            "value": "100",
+            "label": "Amazon Polly Long-Form: $100.00 per 1M"
+          },
+          {
+            "value": "4",
+            "label": "Google Cloud Standard: $4.00 per 1M"
+          },
+          {
+            "value": "4",
+            "label": "Google Cloud WaveNet: $4.00 per 1M"
+          },
+          {
+            "value": "16",
+            "label": "Google Cloud Neural2: $16.00 per 1M"
+          },
+          {
+            "value": "30",
+            "label": "Google Cloud Chirp 3 HD: $30.00 per 1M"
+          },
+          {
+            "value": "60",
+            "label": "Google Cloud Instant custom voice: $60.00 per 1M"
+          },
+          {
+            "value": "160",
+            "label": "Google Cloud Studio: $160.00 per 1M"
+          },
+          {
+            "value": "15",
+            "label": "Deepgram Aura-1: $15.00 per 1M"
+          },
+          {
+            "value": "30",
+            "label": "Deepgram Aura-2: $30.00 per 1M"
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "table",
+        "label": "Cost for your script on every service"
+      }
+    ],
+    "states": {
+      "idle": "输入框空，主按钮降对比并写着 'Paste your script to count it'；右栏不占位",
+      "working": "字符计数即时更新，无等待",
+      "success": "结果列表按费用从低到高，每行费用、读数条、官方链接、核实日期",
+      "error": "只有空白或非纯文本时在输入框下提示 'Paste plain text to count it'",
+      "empty": "与 idle 相同"
+    },
+    "validation": [
+      {
+        "id": "needs-text",
+        "rule": "character_count 0",
+        "message": "Paste plain text to count it"
+      }
+    ],
+    "limits": {
+      "notes": "Plain text only; nothing is uploaded"
+    },
+    "telemetry": [
+      "task-start",
+      "task-complete",
+      "export",
+      "source-click"
+    ]
+  },
+  {
+    "id": "contact-message",
+    "title": "Contact message",
+    "summary": "The site's contact form: a message with a subject and details, delivered to the person who runs the site.",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "trim"
+      ]
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "A message is kept only until the matter is closed and then deleted.",
+    "inputs": [
+      {
+        "id": "subject",
+        "kind": "select",
+        "label": "What is this about",
+        "required": true,
+        "options": [
+          {
+            "value": "wrong-price",
+            "label": "A price that looks wrong"
+          },
+          {
+            "value": "missing-service",
+            "label": "A service that is missing"
+          },
+          {
+            "value": "bad-result",
+            "label": "A result that does not add up"
+          },
+          {
+            "value": "broken-page",
+            "label": "A page that did not work"
+          },
+          {
+            "value": "data",
+            "label": "Your data"
+          }
+        ]
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "placeholder": "Name the service, the figure you saw and where",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "value",
+        "label": "Sent"
+      }
+    ],
+    "states": {
+      "idle": "Empty fields, 'Send message' not ready",
+      "working": "'Sending…' on the button",
+      "success": "Status line: 'Your message was sent.'",
+      "error": "Status line names the empty field",
+      "empty": "Same as idle"
+    },
+    "validation": [
+      {
+        "id": "needs-message",
+        "rule": "message length 0",
+        "message": "Write your message before sending"
+      }
+    ],
+    "limits": {
+      "notes": "No account, no email required"
+    },
+    "telemetry": [
+      "contact-message-run"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "cd62ece9fdf26f32d72677be1aa5ba2ad7366492aedb8d9c03d07ccf85aa2cbd",
+  "assetPlan": [
+  {
+    "path": "/images/narrator-with-script.jpg",
+    "subject": "A narrator at a desk microphone reading from a printed script",
+    "purpose": "",
+    "alt": "A person reading a printed script into a desk microphone",
+    "source": "https://images.pexels.com/photos/4475526/pexels-photo-4475526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/unrecognizable-female-audiobook-narrator-recording-audiobook-4475526/",
+    "license": "pexels-license",
+    "attribution": "kaboompics via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "how-to-read",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set at the column's width beside the how-to-read entries, with a neutral scrim only if a caption needs it; nothing frames it",
+    "caption": "Reading pace changes how long a script runs; the character count does not."
+  },
+  {
+    "path": "/images/entities/amazon-polly-standard.svg",
+    "subject": "Amazon Polly",
+    "purpose": "",
+    "alt": "Amazon Polly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "amazon-polly-standard",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/amazon-polly-neural.svg",
+    "subject": "Amazon Polly",
+    "purpose": "",
+    "alt": "Amazon Polly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "amazon-polly-neural",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/amazon-polly-generative.svg",
+    "subject": "Amazon Polly",
+    "purpose": "",
+    "alt": "Amazon Polly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "amazon-polly-generative",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/amazon-polly-long-form.svg",
+    "subject": "Amazon Polly",
+    "purpose": "",
+    "alt": "Amazon Polly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "amazon-polly-long-form",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/google-cloud-standard.svg",
+    "subject": "Google Cloud",
+    "purpose": "",
+    "alt": "Google Cloud",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "google-cloud-standard",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/google-cloud-wavenet.svg",
+    "subject": "Google Cloud",
+    "purpose": "",
+    "alt": "Google Cloud",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "google-cloud-wavenet",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/google-cloud-neural2.svg",
+    "subject": "Google Cloud",
+    "purpose": "",
+    "alt": "Google Cloud",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "google-cloud-neural2",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/google-cloud-chirp3-hd.svg",
+    "subject": "Google Cloud",
+    "purpose": "",
+    "alt": "Google Cloud",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "google-cloud-chirp3-hd",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/google-cloud-instant-custom-voice.svg",
+    "subject": "Google Cloud",
+    "purpose": "",
+    "alt": "Google Cloud",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "google-cloud-instant-custom-voice",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/google-cloud-studio.svg",
+    "subject": "Google Cloud",
+    "purpose": "",
+    "alt": "Google Cloud",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "google-cloud-studio",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/deepgram-aura-1.svg",
+    "subject": "Deepgram",
+    "purpose": "",
+    "alt": "Deepgram",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "deepgram-aura-1",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/deepgram-aura-2.svg",
+    "subject": "Deepgram",
+    "purpose": "",
+    "alt": "Deepgram",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "deepgram-aura-2",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/deepgram-flux-tts.svg",
+    "subject": "Deepgram",
+    "purpose": "",
+    "alt": "Deepgram",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "deepgram-flux-tts",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/elevenlabs-v4-v3-multilingual-v2.svg",
+    "subject": "ElevenLabs",
+    "purpose": "",
+    "alt": "ElevenLabs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "elevenlabs-v4-v3-multilingual-v2",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/elevenlabs-turbo-flash.svg",
+    "subject": "ElevenLabs",
+    "purpose": "",
+    "alt": "ElevenLabs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "elevenlabs-turbo-flash",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#16333a;--surface:#1f434c;--text:#eef4f2;--accent:#f0b35a;--secondary:#8fb3b8;--radius:14px}\nbody{font-feature-settings:\"tnum\" 1}\n.ss-tool{background:var(--surface);color:var(--text)}\n.ss-tool [role=progressbar],.cost-bar{background:var(--accent)}\nbutton.ss-primary:hover{filter:brightness(1.08)}\nbutton.ss-primary:active{filter:brightness(0.9)}\n:focus-visible{outline:2px solid var(--accent);outline-offset:2px}\n.cost-row{animation:row-in 160ms ease-out both}\n@keyframes row-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}\n@media (prefers-reduced-motion: reduce){.cost-row{animation:none}}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "script-cost",
+    "contact-message"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700&display=swap"],
+  "ogImage": "/images/narrator-with-script.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Calculator",
+    "links": [
+      {
+        "label": "Calculator",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Text To Speech Cost Per Character is an independent site run by its owner. It does not sell speech and is not affiliated with Amazon Polly, Google Cloud, Deepgram or ElevenLabs; every figure is an estimate to help plan a budget, not a bill."
+}

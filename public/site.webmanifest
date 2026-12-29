@@ -1,0 +1,16 @@
+{
+  "name": "Text to Speech Cost Per Character",
+  "short_name": "Text to Speech Cost Per ",
+  "description": "Paste your script and see what it costs to synthesize on each text to speech service, with every price linked to its official page.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#16333a",
+  "theme_color": "#16333a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

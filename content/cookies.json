@@ -1,0 +1,64 @@
+{
+  "title": "Text to Speech Cost Per Character: Cookie Policy",
+  "description": "What Text to Speech Cost Per Character stores in your browser, why a cost calculator needs almost nothing, and how you clear it.",
+  "h1": "Cookie Policy",
+  "heroText": "This page explains what Text to Speech Cost Per Character stores on your device. The short answer: very little. The cost sums are worked out inside the page, so the text you paste into the calculator is not needed for any cookie to do its job.",
+  "ctas": [
+    {
+      "label": "Calculate a cost",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-stores",
+      "title": "What this site stores",
+      "body": "A cookie is a small file a website places in your browser. The calculator itself needs none: converting a script's character count into a price, or an audio-token figure into characters, happens on your device.",
+      "items": [
+        {
+          "title": "Preferences, if you change them",
+          "body": "Should the site remember a display setting you chose, it is kept in your browser's local storage on your device. It holds settings only, never your script."
+        },
+        {
+          "title": "No advertising trackers",
+          "body": "This site does not use advertising cookies to follow you to other websites, and it does not sell data about its visitors."
+        },
+        {
+          "title": "Anything added later",
+          "body": "If a feature that needs another cookie is introduced, such as remembering an account, this page will say what it is named, what it holds and how long it lasts, before it is set."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You remain in control of what your browser keeps, and every choice works the same whether you are comparing a pay-as-you-go rate or a monthly plan.",
+      "steps": [
+        {
+          "title": "Block or clear in the browser",
+          "body": "Every mainstream browser lets you block third-party cookies, delete all cookies, or remove the ones from a single site. Blocking cookies does not stop the calculator from working."
+        },
+        {
+          "title": "Browse privately",
+          "body": "A private or incognito window keeps local storage only until you close the window."
+        },
+        {
+          "title": "Ask a question",
+          "body": "If something here is unclear, or you want a stored setting removed from a device you no longer have, write through the form on the [contact page](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "questions-and-changes",
+      "title": "Questions and changes",
+      "body": "This policy was last reviewed on 29 December 2026. If a new cookie is added, this page changes first. What the site does with messages you send is explained in the [privacy policy](/privacy/), and the rules for using the site are in the [terms of use](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "url": "https://site.example/cookies/"
+  }
+}

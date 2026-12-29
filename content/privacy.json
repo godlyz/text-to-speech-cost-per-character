@@ -1,0 +1,47 @@
+{
+  "title": "Text to Speech Cost Per Character: Privacy Policy",
+  "description": "What happens to the text you paste into the calculator, the messages you send and the cookies this site uses. No accounts, no advertising cookies, no sign-up.",
+  "h1": "Privacy Policy",
+  "heroText": "Text to Speech Cost Per Character is an independent site run by its owner. It has no accounts and takes no payments, so there is very little to say about your data, and this page says all of it.",
+  "ctas": [
+    {
+      "label": "Ask about your data",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "text-you-paste",
+      "title": "The text you paste",
+      "body": "The calculator works inside your browser. What you paste is counted and priced on your own device and is never sent to, or stored on, this site's servers."
+    },
+    {
+      "id": "messages-you-send",
+      "title": "Messages you send",
+      "body": "The contact form delivers what you type in it to the person who runs the site so that it can be answered. A message is kept only until the matter is closed and then deleted."
+    },
+    {
+      "id": "cookies-and-counts",
+      "title": "Cookies and usage counts",
+      "body": "The site sets no advertising or tracking cookies and asks for no cookie consent. It keeps aggregate counts of how often the calculator is used, which contain no script text. Whatever the page stores to keep working can be cleared in your browser settings at any time ([cookie note](/cookies/))."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights and who to ask",
+      "body": "With no accounts there is no customer record to export. Depending on where you live, you may ask what is held about you, have a message deleted or object to its use, by writing through the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://site.example/privacy/",
+    "description": "What happens to the text you paste, the messages you send and the cookies this site uses.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Text to Speech Cost Per Character",
+      "url": "https://site.example/"
+    }
+  }
+}

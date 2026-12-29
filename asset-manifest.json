@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/narrator-with-script.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/amazon-polly-standard.svg",
+    "/images/entities/amazon-polly-neural.svg",
+    "/images/entities/amazon-polly-generative.svg",
+    "/images/entities/amazon-polly-long-form.svg",
+    "/images/entities/google-cloud-standard.svg",
+    "/images/entities/google-cloud-wavenet.svg",
+    "/images/entities/google-cloud-neural2.svg",
+    "/images/entities/google-cloud-chirp3-hd.svg",
+    "/images/entities/google-cloud-instant-custom-voice.svg",
+    "/images/entities/google-cloud-studio.svg",
+    "/images/entities/deepgram-aura-1.svg",
+    "/images/entities/deepgram-aura-2.svg",
+    "/images/entities/deepgram-flux-tts.svg",
+    "/images/entities/elevenlabs-v4-v3-multilingual-v2.svg",
+    "/images/entities/elevenlabs-turbo-flash.svg"
+  ],
+  "missing": []
+}
