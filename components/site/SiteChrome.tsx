@@ -9,6 +9,10 @@ import { Brand, Header, Footer } from "@/components/Layout";
 
 export type SiteChromeProps = { children: ReactNode };
 
+function Logo() {
+  return <img className="brand-logo" src="/brand/logo.svg" alt="" width={32} height={32} />;
+}
+
 function Mark() {
   return (
     <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
@@ -28,7 +32,7 @@ export function SiteHeader({ config = siteConfig, currentPath }: { config?: type
   return (
     <Header
       className="site-header"
-      brand={<Brand name={siteConfig.brandName} logo={siteConfig.brandLogo ?? <Mark />} />}
+      brand={<Brand name={config.brandName} logo={config.brandLogo ? <Logo /> : <Mark />} />}
       links={links}
       menuLabel={ui["chrome.menu"]}
     />

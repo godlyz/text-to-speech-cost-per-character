@@ -157,6 +157,10 @@
   {
     "label": "Calculator",
     "href": "/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
   }
 ],
   "navGroups": [],
