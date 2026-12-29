@@ -130,7 +130,12 @@ button.ss-primary[aria-disabled="true"], button.ss-primary:disabled { opacity: .
 /* the result lands under the input at the tool's full width, not in a half column */
 .ss-tool-body[data-split]:has(.cost-result) { grid-template-columns: minmax(0, 1fr); }
 /* the price table shares the content edge of the reading sections; it scrolls in its own box */
-.home-narrow > .ss-container { grid-column: content; }
+/* every home section sits on the one content edge; prose keeps its measure inside it */
+/* Reading sections sit on the same content edge as the tool, band and footer
+   (the kit's long-reading rule centres them; text keeps its measure below). */
+main > .ss-section:not(.ss-band, .ss-closing) > .ss-container, .home-narrow > .ss-container { grid-column: feature !important; inline-size: auto !important; margin-inline: 0 !important; }
+main .ss-section[data-reading]:not([data-brief]) .ss-flow > :where(p, ul, ol, dl) { max-inline-size: var(--ss-measure); }
+.ss-footer .ss-footer-columns { padding-inline: 0; margin-inline: 0; }
 .home-narrow .ss-scroll table { min-width: 520px; }
 
 /* tables read as tables: cells size to their content, long ones scroll in their box */
