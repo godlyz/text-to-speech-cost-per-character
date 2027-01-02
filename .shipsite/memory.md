@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2027-01-02 · Cloudflare zone created for text-to-speech-cost-per-character.com (zone id 25699a89e07018edc26a3eb26c6692c5, status pending) with assigned nameservers reza.ns.cloudflare.com and tom.ns.cloudflare.com; SSL strict, Always  — why: Domain setup request: zone did not exist in owner Cloudflare account; created zone and applied required HTTPS settings without adding routes, DNS records, Email Routing, or changing site/wrangler config until zone becomes active. (from run_d760a612-e7d)
 
 ## Open issues
 _(none yet)_
